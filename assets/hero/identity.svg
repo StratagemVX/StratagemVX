@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-labelledby="title desc">
+<title id="title">Stratagem VX</title><desc id="desc">Architectural perspective with an illustrated figure walking through a colonnade.</desc>
+<defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#354658"/><stop offset="1" stop-color="#142231"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#25384a"/><stop offset="1" stop-color="#101a25"/></linearGradient><linearGradient id="coat" x2="1" y2=".4"><stop stop-color="#64788a"/><stop offset="1" stop-color="#243343"/></linearGradient></defs>
+<rect width="1440" height="460" fill="#0b1220"/>
+<path d="M780 0H1440V310L1110 245 780 310Z" fill="url(#wall)"/>
+<path d="M780 310 1110 245 1440 310V460H780Z" fill="url(#floor)"/>
+<g fill="none" stroke="#6c8296" opacity=".35"><path d="M1110 245 810 460M1110 245 980 460M1110 245 1110 460M1110 245 1300 460M1110 245 1440 424M780 360H1440M780 410H1440"/></g>
+<g fill="#506174"><path d="M1350 0h65v380h-65z"/><path d="M1240 45h45v265h-45z"/><path d="M1160 85h30v180h-30z"/></g><g fill="#263848"><path d="M1350 0l-25 18v346l25 16z"/><path d="M1240 45l-18 12v241l18 12z"/><path d="M1160 85l-12 8v164l12 8z"/></g>
+<ellipse cx="1090" cy="405" rx="95" ry="12" fill="#080d14" opacity=".55"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M1080 245 1106 260 1142 395 1125 402 1080 310 1060 270Z" fill="#445569"/>
+<path d="M1061 245 1091 263 1063 323 1035 392 1017 385 1039 310Z" fill="#2c3d50"/>
+<path d="M1017 385 1037 391 1039 403H1000Q995 397 1006 392Z M1125 391 1143 390 1155 401Q1157 406 1149 407H1122Z" fill="#0a1018"/>
+<path d="M1060 130Q1084 116 1112 133L1122 245Q1095 263 1057 248L1048 181Z" fill="url(#coat)"/>
+<path d="M1071 131 1085 150 1101 130 1095 181 1078 182Z" fill="#d7e0e7"/>
+<path d="M1053 143 1033 192 1045 239M1110 143 1132 192 1119 230" fill="none" stroke="#45596b" stroke-width="18"/>
+<path d="M1045 237l4 10M1119 228l-4 11" stroke="#bb937a" stroke-width="10"/>
+<path d="M1074 116v16l12 10 11-10v-17" fill="#bc967d"/>
+<ellipse cx="1085" cy="94" rx="21" ry="27" fill="#c5a087"/>
+<path d="M1065 100Q1055 67 1085 64Q1112 65 1106 95L1098 80Q1079 88 1068 83Z" fill="#263747"/>
+<path d="M1070 132 1060 151 1077 177M1101 131 1110 151 1096 177" fill="none" stroke="#788b9a" stroke-width="2"/>
+</g>
+<path d="M78 82h54" stroke="#80aaff" stroke-width="4"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f1f5f9"><text x="78" y="118" font-size="23" letter-spacing="5">STRATAGEM VX</text><text x="74" y="214" font-size="68" font-weight="700">Chethan Kumar</text><text x="76" y="288" font-size="68" font-weight="700">B S</text><text x="79" y="350" font-size="25" fill="#cbd5e1">Software development / Application security</text><text x="79" y="392" font-size="21" fill="#aabbd0">Bengaluru, India</text></g></svg>
