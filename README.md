@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/profile/hero.webp" width="100%" alt="Stratagem VX · Chethan Kumar B S · AI Engineer, Ethical Hacker, System Architect"><br>
 <img src="assets/profile/boot.webp" width="100%" alt="System initialize. I build full-stack applications, language tools and computer vision prototypes. My focus is AI-powered security."><br>
-<picture><source media="(max-width: 600px)" srcset="assets/profile/work-mission-mobile.webp"><img src="assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and database engineering. Mission map: deep learning, Zero Trust, Next.js, mobile development and UI/UX."></picture><br>
+<picture><source media="(max-width: 600px)" srcset="assets/profile/work-mission-mobile.webp"><img src="assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, mobile development and UI/UX."></picture><br>
 <img src="assets/profile/technology.webp" width="100%" alt="Tech arsenal: Python, JavaScript, TypeScript, TensorFlow, PyTorch, OpenCV, React, Next.js, Tailwind, Node.js, Express, MySQL, MongoDB, Redis, Docker, Git and Linux."><br>
 <img src="assets/profile/metrics.webp" width="100%" alt="December 6, 2026 public snapshot: 24 repositories, 23 non-forks and 1 star on non-forks. Among 19 non-forks with a detected primary language: TypeScript 8, JavaScript 3, HTML 3, other 5."><br>
 <picture><source media="(max-width: 600px)" srcset="assets/profile/personal-mobile.webp"><img src="assets/profile/personal.webp" width="100%" alt="Beyond the code: crime psychology, deep focus music, digital security and human behavior. Current status: AI-powered security, neural networks, cryptography, Zero Trust and real-time services."></picture><br>
@@ -20,7 +20,7 @@ I’m **Chethan Kumar B S**. I build full-stack applications, language tools and
 | Cybersecurity | Penetration testing, vulnerability assessment, security architecture and Zero Trust |
 | AI engineering | Neural network design, ML deployment, computer vision and natural language processing |
 | Full-stack development | Scalable APIs, microservices, real-time systems and cloud architecture |
-| Database engineering | Query optimization, schema design, data security and performance tuning |
+| System Design Architect | System architecture, scalability, reliability and performance |
 
 **Languages and tools** · Python, JavaScript, TypeScript, C++, React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST APIs, GraphQL, MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV, Docker, Git, Linux and VS Code.
 
