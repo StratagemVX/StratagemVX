@@ -4,9 +4,13 @@
 
 <img align="right" width="22%" src="assets/profile/developer-desk.webp" alt="Developer working at two monitors">
 
-I work on language tools, indoor perception, and privacy-focused web applications. I’m interested in how a model’s output becomes something a person can understand and use.
+I build language tools, indoor perception prototypes, and privacy-focused web applications. Across all three, I’m interested in what happens after a model makes a prediction. How does a person understand it, and what can they do with it?
 
-**System Design Architect** · My interests include service boundaries, scalable APIs, and how a system behaves when one component fails.
+**Applied AI** · I compare how language tools handle the same input and explore how computer vision can help identify obstacles indoors.
+
+**System Design Architect** · I work through the boundaries between a client, an API, and its data store. Two questions guide my designs. Which data needs to leave the device, and what should the user see if a service goes offline?
+
+**Current focus** · I’m learning how to evaluate models before release and deploy them through repeatable cloud workflows.
 
 <br clear="all">
 
@@ -43,28 +47,21 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 [![Animated arcade characters cross my GitHub contribution calendar](assets/profile/contribution-eater.svg)](https://github.com/StratagemVX?tab=overview)
 
-The squares show my public contribution levels from **December 7, 2025 through December 6, 2026**. [Current activity](https://github.com/StratagemVX?tab=overview) · [Daily contribution snake](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)
-
-<details>
-<summary>Repository statistics · December 6, 2026</summary>
-
-24 public repositories, including 23 non-forks. Across the 19 non-forks with a detected primary language, GitHub listed TypeScript for 8, JavaScript for 3, HTML for 3, and other languages for 5. Public non-fork repositories had 1 star in total.
-
-</details>
-
 ## Beyond the code
 
 <img src="assets/profile/interest-signals-serif.svg" width="100%" alt="Four illuminated dials represent crime psychology, human behavior, digital privacy, and deep-focus music.">
 
 ## Let’s connect
 
-For collaborations in AI or security, reach me through LinkedIn or email.
+I’m open to collaborating on applied AI, privacy, and reliable web systems.
 
 <p align="center">
-<a href="https://chethan-kumar-portfolio.vercel.app/"><img src="assets/profile/link-portfolio.webp" width="23%" alt="Visit my portfolio"></a>
-<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="assets/profile/link-linkedin.webp" width="23%" alt="Connect on LinkedIn"></a>
-<a href="https://github.com/StratagemVX"><img src="assets/profile/link-github.webp" width="23%" alt="GitHub profile"></a>
-<a href="mailto:chethan.athulith@outlook.com"><img src="assets/profile/link-email.webp" width="23%" alt="Email me"></a>
+<a href="https://chethan-kumar-portfolio.vercel.app/"><img src="assets/profile/contact-portfolio.svg" width="142" height="46" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="assets/profile/contact-linkedin.svg" width="142" height="46" alt="LinkedIn"></a>
+<a href="https://github.com/StratagemVX"><img src="assets/profile/contact-github.svg" width="142" height="46" alt="GitHub"></a>
+<a href="mailto:chethan.athulith@outlook.com"><img src="assets/profile/contact-email.svg" width="142" height="46" alt="Email"></a>
 </p>
+
+<p align="center"><em>I want the systems I build to be easy to understand, careful with personal data, and dependable when people need them.</em></p>
 
 <img src="assets/profile/skyline.webp" width="100%" alt="">
