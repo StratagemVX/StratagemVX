@@ -4,50 +4,39 @@
 
 <img align="right" width="22%" src="assets/profile/developer-desk.webp" alt="Developer working at two monitors">
 
-I'm **Chethan Kumar B S (`StratagemVX`)** — a software engineer building applied NLP/CV tools, full-stack web applications, and privacy-conscious systems. Across my work, I focus on what happens after a model or API produces a result: how users interact with it, what data leaves the client, and how the system behaves under real-world constraints.
+I build language tools, indoor perception prototypes, and privacy-focused web applications. Across all three, I’m interested in what happens after a model makes a prediction. How does a person understand it, and what can they do with it?
 
-**Applied AI** · Comparing classical and neural NLP pipelines (SymSpell, TextBlob, NLTK, scikit-learn) and exploring real-time computer vision with YOLOv8 and OpenCV.
+**Applied AI** · I compare how language tools handle the same input and explore how computer vision can help identify obstacles indoors.
 
-**Full-Stack & Systems** · Building typed React/TypeScript interfaces backed by FastAPI, Spring Boot 3, Node.js/Express, and PostgreSQL/MongoDB.
+**System Design Architect** · I work through the boundaries between a client, an API, and its data store. Two questions guide my designs. Which data needs to leave the device, and what should the user see if a service goes offline?
+
+**Current focus (learning goals)** · I’m learning how to evaluate models before release and deploy them through repeatable cloud workflows.
 
 <br clear="all">
 
-## Featured public projects
+## Featured projects
 
-| Project | What it does | Stack | How to explore |
-|---|---|---|---|
-| [**spellSense-NLP_AAT**](https://github.com/StratagemVX/spellSense-NLP_AAT) | Compares SymSpell and TextBlob spelling correction side by side with an interactive editor and algorithm breakdown. | FastAPI, Python, `symspellpy`, TextBlob, React 19, TypeScript, Vite 8 | Run `uvicorn app.main:app` in `backend/` and `npm ci && npm run dev` in `frontend/`. |
-| [**Cloud-AAT**](https://github.com/StratagemVX/Cloud-AAT) | Real-time WebSocket/STOMP chat application with an FAQ chatbot, H2/MySQL persistence, and Docker/Kubernetes configs. | Java 21, Spring Boot 3.4.3, WebSocket/STOMP, JPA, H2, Docker | Run `mvn clean verify` and `mvn spring-boot:run` (default port `5000`). |
-| [**Queue-buddy-final**](https://github.com/StratagemVX/Queue-buddy-final) | Clinic appointment booking and queue management portal with patient, doctor, and admin dashboards. | React, TypeScript, Vite, Tailwind CSS, Supabase SQL & Edge Function | Configure Supabase env vars, then run `npm ci && npm run dev`. |
-| [**microfinance**](https://github.com/StratagemVX/microfinance) | Microfinance loan origination and customer/admin portal with EMI calculation and password-reset email workflows. | Node.js, Express, EJS, MongoDB/Mongoose, JWT, Nodemailer | Configure `.env` with `MONGODB_URI`, then run `npm install && npm start`. *(Fix pending in PR #5)* |
-| [**SDC-Level-3**](https://github.com/StratagemVX/SDC-Level-3) | ShadowComm client cipher web interface paired with a local Node.js JSON API server. | React, TypeScript, Vite, Node.js | Run `npm ci && npm run dev` to launch Vite and `server/index.js`. |
-| [**KarnexTracker**](https://github.com/StratagemVX/KarnexTracker) | Client-side productivity workspace with task, habit, assignment, weekly planner, and PDF/print report views. | React 19, Vite 8, Tailwind CSS 4, Zustand, Recharts, jsPDF | Run `npm ci && npm run dev`. |
+> **Note:** Detailed 27-section documentation and captured previews for the projects below are live on their audit PR branches (pending merge into `main`).
+
+| Project | What a user can accomplish | Links & Preview |
+|---|---|---|
+| [**spellSense-NLP_AAT**](https://github.com/StratagemVX/spellSense-NLP_AAT) | Compare SymSpell (`0.699 ms`) and TextBlob (`178.823 ms`) spelling corrections side by side with per-token confidence scores. | [Repository](https://github.com/StratagemVX/spellSense-NLP_AAT) · [Walkthrough (PR #5)](https://github.com/StratagemVX/spellSense-NLP_AAT/blob/audit/readme-and-fixes-2026/README.md#23-evaluator-walkthrough--5-minute-demo-script)<br><img src="https://raw.githubusercontent.com/StratagemVX/spellSense-NLP_AAT/audit/readme-and-fixes-2026/docs/screenshots/corrector-desktop.png" width="280" alt="SpellSense Corrector result"> |
+| [**Queue-buddy-final**](https://github.com/StratagemVX/Queue-buddy-final) | Track live clinic OPD queues with estimated wait times and advance patient tokens from the Doctor Panel in Demo Mode. | [Repository](https://github.com/StratagemVX/Queue-buddy-final) · [Walkthrough (PR #3)](https://github.com/StratagemVX/Queue-buddy-final/blob/audit/readme-and-fixes-2026/README.md#23-evaluator-walkthrough--5-minute-demo-script)<br><img src="https://raw.githubusercontent.com/StratagemVX/Queue-buddy-final/audit/readme-and-fixes-2026/docs/screenshots/queue-status-desktop.png" width="280" alt="QueueBuddy live queue status"> |
+| [**Major-Project**](https://github.com/StratagemVX/Major-Project) | Run a YOLOv8n + OpenCV webcam prototype that tracks object centroids, lateral speed, and bounding-box approach velocity. | [Repository](https://github.com/StratagemVX/Major-Project) · [Walkthrough (PR #3)](https://github.com/StratagemVX/Major-Project/blob/audit/readme-and-fixes-2026/README.md#23-evaluator-walkthrough--5-minute-demo-script) *(early prototype; live capture pending)* |
+| [**KarnexTracker**](https://github.com/StratagemVX/KarnexTracker) | Manage tasks, habits, assignments, weekly schedules, and printable PDF reports in a client-side React 19 + Zustand workspace. | [Repository](https://github.com/StratagemVX/KarnexTracker) · [Walkthrough (PR #3)](https://github.com/StratagemVX/KarnexTracker/blob/audit/readme-and-fixes-2026/README.md#23-evaluator-walkthrough--5-minute-demo-script) |
+
+<p align="center">
+  <a href="https://github.com/StratagemVX?tab=repositories"><strong>Browse repositories →</strong></a>
+</p>
 
 ## Public repository index
 
 <details>
-<summary>Browse all other public repositories by category</summary>
+<summary>Other public repositories by category (excluding private repositories and myportfolio)</summary>
 
-### Web Applications & Portfolios
-- [**Amulya-portfolio-webpage**](https://github.com/StratagemVX/Amulya-portfolio-webpage) — Responsive personal portfolio built with React, TypeScript, Vite, and shadcn/ui.
-- [**arogyamitraa**](https://github.com/StratagemVX/arogyamitraa) — Health and wellness React + TypeScript web application with Vitest unit tests.
-- [**Lab-Clarity-Final**](https://github.com/StratagemVX/Lab-Clarity-Final) — Laboratory report interpretation web interface built with React, TypeScript, and Vite.
-- [**Secret-snap**](https://github.com/StratagemVX/Secret-snap) — React + TypeScript + Vite web application using Tailwind CSS and shadcn/ui.
-- [**birthdaysurprizee**](https://github.com/StratagemVX/birthdaysurprizee) — Static multimedia celebration site with an interactive Memory Tree (`memoryTree.html`) and Node asset verification (`tests/verify_site.mjs`).
-- [**DravidProject**](https://github.com/StratagemVX/DravidProject) — Single-page HTML5/CSS3 3D hover-flip greeting card.
-
-### AI, ML & Academic Lab Suites
-- [**Major-Project**](https://github.com/StratagemVX/Major-Project) — Early-stage YOLOv8n + OpenCV webcam motion and approach-velocity tracking prototype (`input_layer/webcam.py`). *(CPU/path fixes pending in PR #3)*
-- [**sdc-activity**](https://github.com/StratagemVX/sdc-activity) — Ames Housing `SalePrice` regression notebook (`Untitled.ipynb`) comparing Linear Regression and Random Forest Regressor.
-- [**Ml-lab**](https://github.com/StratagemVX/Ml-lab) — Browser-based gallery serving 10 bundled Python AI/ML `.txt` programs with Prism syntax highlighting.
-- [**nlplabprograms**](https://github.com/StratagemVX/nlplabprograms) — Single-file offline HTML reference for 12 NLTK, CYK parsing, TF-IDF, and N-gram NLP lab programs (`MVJ22CS72`).
-- [**Lab-programs**](https://github.com/StratagemVX/Lab-programs) — Static Spring Web/Initializr guide (`index.html`, `initializr.html`) with 7 downloadable Maven/Spring Boot `.zip` archives.
-
-### Forks, Archived & Empty Repositories
-- [**ipywidgets**](https://github.com/StratagemVX/ipywidgets) *(Fork of [`jupyter-widgets/ipywidgets`](https://github.com/jupyter-widgets/ipywidgets))* — Upstream fork with 1 `README.md` commit ahead (72 commits behind upstream).
-- [**ShadowComm**](https://github.com/StratagemVX/ShadowComm) *(Archived)* — Read-only namespace placeholder pointing to [`SDC-Level-3`](https://github.com/StratagemVX/SDC-Level-3) and [`Manohar005-PY/Shadow_comm`](https://github.com/Manohar005-PY/Shadow_comm).
-- [**Lab-Project**](https://github.com/StratagemVX/Lab-Project) *(Archived)* — Read-only archive of the Spring Web/Initializr static reference.
-- [**data-shadow-web**](https://github.com/StratagemVX/data-shadow-web), [**Github-interactive-webpage**](https://github.com/StratagemVX/Github-interactive-webpage), [**qdsqwsdqw**](https://github.com/StratagemVX/qdsqwsdqw) — Empty placeholder repositories (0 commits).
+- **Full-Stack & Web Apps:** [`Cloud-AAT`](https://github.com/StratagemVX/Cloud-AAT) (Spring Boot 3.4.3 WebSocket/STOMP chat + FAQ bot) · [`microfinance`](https://github.com/StratagemVX/microfinance) (Express/EJS/MongoDB loan portal) · [`SDC-Level-3`](https://github.com/StratagemVX/SDC-Level-3) (React + Node.js cipher UI) · [`Lab-Clarity-Final`](https://github.com/StratagemVX/Lab-Clarity-Final) · [`arogyamitraa`](https://github.com/StratagemVX/arogyamitraa) · [`Amulya-portfolio-webpage`](https://github.com/StratagemVX/Amulya-portfolio-webpage) · [`Secret-snap`](https://github.com/StratagemVX/Secret-snap) · [`birthdaysurprizee`](https://github.com/StratagemVX/birthdaysurprizee) · [`DravidProject`](https://github.com/StratagemVX/DravidProject)
+- **ML, NLP & Lab Suites:** [`sdc-activity`](https://github.com/StratagemVX/sdc-activity) (Ames Housing Linear Regression & Random Forest notebook) · [`Ml-lab`](https://github.com/StratagemVX/Ml-lab) · [`nlplabprograms`](https://github.com/StratagemVX/nlplabprograms) · [`Lab-programs`](https://github.com/StratagemVX/Lab-programs)
+- **Forks, Archived & Empty:** [`ipywidgets`](https://github.com/StratagemVX/ipywidgets) *(Fork of `jupyter-widgets/ipywidgets`, 1 README commit ahead)* · [`ShadowComm`](https://github.com/StratagemVX/ShadowComm) *(Archived)* · [`Lab-Project`](https://github.com/StratagemVX/Lab-Project) *(Archived)* · [`data-shadow-web`](https://github.com/StratagemVX/data-shadow-web), [`Github-interactive-webpage`](https://github.com/StratagemVX/Github-interactive-webpage), [`qdsqwsdqw`](https://github.com/StratagemVX/qdsqwsdqw) *(Empty, 0 commits)*
 
 </details>
 
@@ -55,11 +44,12 @@ I'm **Chethan Kumar B S (`StratagemVX`)** — a software engineer building appli
 
 <picture><source media="(max-width: 600px)" srcset="assets/profile/mission-stacked.svg"><img src="assets/profile/mission-panels.svg" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, Cloud Architecture &amp; DevOps, and UI/UX."></picture>
 
-I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architecture & DevOps**, and **UI/UX design**.
+- **Demonstrated in public repositories:** Python NLP (`spellSense-NLP_AAT`), YOLOv8n/OpenCV (`Major-Project`), scikit-learn (`sdc-activity`), React/TypeScript/Vite (`Queue-buddy-final`, `KarnexTracker`, `SDC-Level-3`), Java 21 / Spring Boot 3 (`Cloud-AAT`), and Node.js/Express (`microfinance`).
+- **Active learning goals:** Deep learning model evaluation, Zero Trust boundaries, Next.js, Cloud Architecture & DevOps, and UI/UX design.
 
 ## Building AI products
 
-[![AI product roadmap. LLM research and model optimization join MLOps and data engineering at production deployment. Reaching millions is the long-term goal.](https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/ai-product-roadmap.svg)](assets/profile/ai-product-roadmap.svg)
+![AI product roadmap: LLM research and model optimization join MLOps and data engineering at production deployment.](https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/ai-product-roadmap.svg)
 
 ## Tech arsenal
 
@@ -69,19 +59,18 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 </picture>
 
 <details>
-<summary>Technologies verified across public repositories</summary>
+<summary>Demonstrated technologies linked to public source files</summary>
 
-- **Languages** — TypeScript, JavaScript (ES2022+), Python 3, Java 21, HTML5, CSS3, SQL
-- **Frontend** — React (18/19), Vite, Tailwind CSS, shadcn/ui, EJS, Zustand, Recharts
-- **Backend & APIs** — FastAPI, Spring Boot 3 (WebSocket/STOMP, Data JPA), Node.js, Express
-- **AI, NLP & Data** — Ultralytics YOLOv8, OpenCV, PyTorch, scikit-learn, pandas, NLTK, SymSpell, TextBlob
-- **Databases & Tooling** — PostgreSQL / Supabase, MongoDB / Mongoose, H2, Docker, Kubernetes, GitHub Actions, Vitest, ESLint
+- **Python, NLP & Computer Vision:** `symspellpy` & `textblob` (`spellSense-NLP_AAT/backend/app/nlp/symspell_engine.py`), `ultralytics` YOLOv8n & OpenCV (`Major-Project/input_layer/webcam.py`), `scikit-learn` & `pandas` (`sdc-activity/Untitled.ipynb`).
+- **Frontend (React, TypeScript, Vite, Tailwind):** `Queue-buddy-final/src/pages/QueueStatus.tsx`, `KarnexTracker/src/store/useAppStore.js`, `SDC-Level-3/src/App.tsx`.
+- **Backend & APIs:** FastAPI (`spellSense-NLP_AAT/backend/app/api/endpoints.py`), Spring Boot 3.4.3 WebSocket/STOMP (`Cloud-AAT/src/main/java/com/chatapp/controller/ChatController.java`), Node.js/Express (`microfinance/server/app.js`).
+- **Databases & Infra:** Supabase PostgreSQL migrations (`Queue-buddy-final/supabase/migrations/`), MongoDB/Mongoose (`microfinance/server/models/`), H2/MySQL (`Cloud-AAT/src/main/resources/application.properties`), Docker & Kubernetes (`Cloud-AAT/Dockerfile`, `Cloud-AAT/kubernetes-manifest.yaml`).
 
 </details>
 
 ## Contribution eater
 
-[![Animated arcade characters cross my GitHub contribution calendar](assets/profile/contribution-eater.svg)](https://github.com/StratagemVX?tab=overview)
+[![Animated arcade characters crossing GitHub contribution calendar — open StratagemVX contribution overview](assets/profile/contribution-eater.svg)](https://github.com/StratagemVX?tab=overview)
 
 ## Beyond the code
 
@@ -95,10 +84,10 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 I’m open to collaborating on applied AI, privacy, and reliable web systems.
 
 <p align="center">
-<a href="https://chethan-kumar-portfolio.vercel.app/"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-portfolio.svg" width="142" height="46" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-linkedin.svg" width="142" height="46" alt="LinkedIn"></a>
-<a href="https://github.com/StratagemVX"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-github.svg" width="142" height="46" alt="GitHub"></a>
-<a href="mailto:chethan.athulith@outlook.com"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-email.svg" width="142" height="46" alt="Email"></a>
+<a href="https://chethan-kumar-portfolio.vercel.app/" aria-label="Open Portfolio"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-portfolio.svg" width="142" height="46" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb" aria-label="Open LinkedIn Profile"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-linkedin.svg" width="142" height="46" alt="LinkedIn"></a>
+<a href="https://github.com/StratagemVX?tab=repositories" aria-label="Browse StratagemVX GitHub Repositories"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-github.svg" width="142" height="46" alt="GitHub Repositories"></a>
+<a href="mailto:chethan.athulith@outlook.com" aria-label="Send Email"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-email.svg" width="142" height="46" alt="Email"></a>
 </p>
 
 <p align="center"><em>I want the systems I build to be easy to understand, careful with personal data, and dependable when people need them.</em></p>
