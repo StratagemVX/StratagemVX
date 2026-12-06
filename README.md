@@ -22,13 +22,13 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 ## Building AI products
 
-[![AI product roadmap. LLM research and model optimization join MLOps and data engineering at production deployment. Reaching millions is the long-term goal.](assets/profile/ai-product-roadmap.svg)](assets/profile/ai-product-roadmap.svg)
+[![AI product roadmap. LLM research and model optimization join MLOps and data engineering at production deployment. Reaching millions is the long-term goal.](https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/ai-product-roadmap.svg)](assets/profile/ai-product-roadmap.svg)
 
 ## Tech arsenal
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile/tech-matrix-mobile.svg">
-  <img width="100%" src="assets/profile/tech-matrix.svg" alt="Engineering stack across programming languages, AI and computer vision, frontend, backend APIs, databases, and development tools.">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/tech-matrix-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/tech-matrix.svg" alt="Engineering stack across programming languages, AI and computer vision, frontend, backend APIs, databases, and development tools.">
 </picture>
 
 <details>
@@ -49,17 +49,17 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 ## Beyond the code
 
-<img src="assets/profile/interest-signals-serif.svg" width="100%" alt="Four illuminated dials represent crime psychology, human behavior, digital privacy, and deep-focus music.">
+<img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/interest-signals-serif.svg" width="100%" alt="Four illuminated dials represent crime psychology, human behavior, digital privacy, and deep-focus music.">
 
 ## Let’s connect
 
 I’m open to collaborating on applied AI, privacy, and reliable web systems.
 
 <p align="center">
-<a href="https://chethan-kumar-portfolio.vercel.app/"><img src="assets/profile/contact-portfolio.svg" width="142" height="46" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="assets/profile/contact-linkedin.svg" width="142" height="46" alt="LinkedIn"></a>
-<a href="https://github.com/StratagemVX"><img src="assets/profile/contact-github.svg" width="142" height="46" alt="GitHub"></a>
-<a href="mailto:chethan.athulith@outlook.com"><img src="assets/profile/contact-email.svg" width="142" height="46" alt="Email"></a>
+<a href="https://chethan-kumar-portfolio.vercel.app/"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-portfolio.svg" width="142" height="46" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-linkedin.svg" width="142" height="46" alt="LinkedIn"></a>
+<a href="https://github.com/StratagemVX"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-github.svg" width="142" height="46" alt="GitHub"></a>
+<a href="mailto:chethan.athulith@outlook.com"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/contact-email.svg" width="142" height="46" alt="Email"></a>
 </p>
 
 <p align="center"><em>I want the systems I build to be easy to understand, careful with personal data, and dependable when people need them.</em></p>
