@@ -22,15 +22,20 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 ## Tech arsenal
 
-<img src="assets/profile/technology.webp" width="100%" alt="Tech arsenal: Python, JavaScript, TypeScript, TensorFlow, PyTorch, OpenCV, React, Next.js, Tailwind, Node.js, Express, MySQL, MongoDB, Redis, Docker, Git and Linux.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile/tech-matrix-mobile.svg">
+  <img width="100%" src="assets/profile/tech-matrix.svg" alt="Engineering stack across programming languages, AI and computer vision, frontend, backend APIs, databases, and development tools.">
+</picture>
 
 <details>
-<summary>Full technology stack</summary>
+<summary>Explore the tools and where they fit</summary>
 
-- **Languages** · Python, JavaScript, TypeScript, C++
-- **Web & APIs** · React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST, GraphQL
-- **Data & AI** · MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV
-- **Systems & tools** · Docker, Git, Linux, VS Code
+- **Programming languages** — Python for data processing, JavaScript and TypeScript for web applications, and C++ for work that needs control over memory and performance.
+- **AI and computer vision** — OpenCV for image processing, scikit-learn for classical machine-learning baselines, and PyTorch or TensorFlow for neural networks.
+- **Frontend development** — HTML5 gives a page its structure. React and Next.js organize its components and routes, while Tailwind CSS handles responsive styling.
+- **Backend and APIs** — Node.js and Express handle server requests. REST organizes operations around resources, while GraphQL lets a client specify the fields it needs.
+- **Databases and caching** — PostgreSQL and MySQL store relational data, MongoDB stores documents, and Redis provides fast key-based access.
+- **Development tools** — VS Code for editing and debugging, Git for version history, Linux for the runtime environment, and Docker for packaging services with their dependencies.
 
 </details>
 
