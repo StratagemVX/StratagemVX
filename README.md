@@ -11,7 +11,7 @@
 
 <img src="assets/hero/identity.svg" alt="STRATAGEM VX — AI Engineer, Ethical Hacker, System Architect" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=60a5fa&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%3E+Designing+systems+that+think%2C+defend%2C+and+scale;%3E+Security+First.+Intelligence+Always." />
+<p><em>Designing systems that think, defend, and scale.<br/>Security First. Intelligence Always.</em></p>
 
 <br/>
 
@@ -319,7 +319,7 @@ graph TD
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,25:0b1220,50:172233,75:263548,100:1d4ed8&height=150&section=footer&text=Code%20With%20Purpose%20•%20Defend%20With%20Precision%20•%20Innovate%20Without%20Limits&fontSize=18&fontColor=f1f5f9&animation=fadeIn" />
+<img src="assets/hero/footer.svg" width="100%" alt="Code With Purpose · Defend With Precision · Innovate Without Limits" />
 
 </div>
 
