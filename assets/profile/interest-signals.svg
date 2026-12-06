@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="150" viewBox="0 0 640 150" role="img" aria-labelledby="title desc">
+<title id="title">Beyond the code</title><desc id="desc">Four illuminated instruments depict a fingerprint, a constellation of people, a privacy shield and an audio spectrum.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="1"><stop stop-color="#17253e"/><stop offset=".55" stop-color="#0b1427"/><stop offset="1" stop-color="#201833"/></linearGradient>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#405471"/></pattern>
+ <g id="dial"><circle r="39" stroke="#394866"/><circle r="34" stroke="#3a4a69" stroke-dasharray="1 6"/><path d="M-39 0a39 39 0 0 1 39-39m39 39a39 39 0 0 1-12 28" stroke-width="2"/></g>
+ <style>.sweep{animation:spin 14s linear infinite}.beat{transform-box:fill-box;transform-origin:center;animation:beat 2.2s ease-in-out infinite alternate}.late{animation-delay:-1s}@keyframes spin{to{transform:rotate(360deg)}}@keyframes beat{to{transform:scaleY(.5)}}@media(prefers-reduced-motion:reduce){.sweep,.beat{animation:none}}</style>
+</defs>
+<path d="M16 1H632L639 8V134L624 149H8L1 141V16Z" fill="url(#night)" stroke="#596e94"/><path d="M17 6H631V131L619 144H7V18Z" fill="url(#dots)"/>
+<g fill="none" stroke="#475d84"><path d="M30 63H610M30 68H610" opacity=".4"/><path d="M10 31V15l7-7h34m579 108v18l-8 8h-38" stroke="#8fa6d7"/></g>
+<g fill="#0f192c" stroke-width="1.6">
+ <g transform="translate(86 65)" stroke="#86deff"><use xlink:href="#dial"/><g fill="none" stroke-linecap="round"><path d="M-15 9v-9a15 15 0 0 1 30 0c0 8-1 14-4 19M-10 14V0a10 10 0 0 1 20 0c0 8-1 14-4 19M-5 16V0a5 5 0 0 1 10 0c0 6-1 13-4 17M0 0c0 6-1 11-3 15"/><circle class="sweep" r="29" stroke-dasharray="11 172" opacity=".65"/></g></g>
+ <g transform="translate(242 65)" stroke="#baaaff"><use xlink:href="#dial"/><path d="m-17 9 10-22 22 5 5 19-19 6-18-8 32-17M-7-13l8 30" fill="none"/><g fill="#cabfff"><circle cx="-17" cy="9" r="3"/><circle cx="-7" cy="-13" r="4"/><circle cx="15" cy="-8" r="3"/><circle cx="20" cy="11" r="2"/><circle cx="1" cy="17" r="3"/></g></g>
+ <g transform="translate(398 65)" stroke="#84e7d1"><use xlink:href="#dial"/><path d="m0-20 17 7v14q0 12-17 21Q-17 13-17 1v-14z"/><rect x="-7" y="-1" width="14" height="11" rx="2"/><path d="M-4-1v-4a4 4 0 0 1 8 0v4M0 3v3"/></g>
+ <g transform="translate(554 65)" stroke="#dfa8ff"><use xlink:href="#dial"/><g stroke-width="3.4" stroke-linecap="round"><path class="beat" d="M-18-5V5m12-21v32M6-10v20m12-14v8"/><path class="beat late" d="M-12-10v20M0-21v42m12-28v14"/></g></g>
+</g><g fill="#e0eaff" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" text-anchor="middle"><text x="86" y="127">Crime psychology</text><text x="242" y="127">Human behavior</text><text x="398" y="127">Digital privacy</text><text x="554" y="127">Deep-focus music</text></g></svg>
