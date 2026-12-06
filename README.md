@@ -49,7 +49,10 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 ## Beyond the code
 
-<img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/interest-signals-serif.svg" width="100%" alt="Four illuminated dials represent crime psychology, human behavior, digital privacy, and deep-focus music.">
+<picture>
+  <source media="(min-width: 0px)" srcset="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/interest-signals-serif.svg">
+  <img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/c07f4fe98e43c0c80378d9515ef4ffe7d0a77dde/assets/profile/interest-signals-serif.svg" width="100%" alt="Four illuminated dials represent crime psychology, human behavior, digital privacy, and deep-focus music.">
+</picture>
 
 ## Let’s connect
 
