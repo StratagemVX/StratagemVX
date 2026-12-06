@@ -1,22 +1,44 @@
-![Stratagem VX — Chethan Kumar B S. AI Engineer · Ethical Hacker · System Architect.](assets/profile/hero.webp)
+<div align="center">
+<img src="assets/profile/hero.webp" width="100%" alt="Stratagem VX · Chethan Kumar B S · AI Engineer, Ethical Hacker, System Architect"><br>
+<img src="assets/profile/boot.webp" width="100%" alt="System initialize. I build full-stack applications, language tools and computer vision prototypes. My focus is AI-powered security."><br>
+<picture><source media="(max-width: 600px)" srcset="assets/profile/work-mission-mobile.webp"><img src="assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and database engineering. Mission map: deep learning, Zero Trust, Next.js, mobile development and UI/UX."></picture><br>
+<img src="assets/profile/technology.webp" width="100%" alt="Tech arsenal: Python, JavaScript, TypeScript, TensorFlow, PyTorch, OpenCV, React, Next.js, Tailwind, Node.js, Express, MySQL, MongoDB, Redis, Docker, Git and Linux."><br>
+<img src="assets/profile/metrics.webp" width="100%" alt="December 6, 2026 public snapshot: 24 repositories, 23 non-forks and 1 star on non-forks. Among 19 non-forks with a detected primary language: TypeScript 8, JavaScript 3, HTML 3, other 5."><br>
+<picture><source media="(max-width: 600px)" srcset="assets/profile/personal-mobile.webp"><img src="assets/profile/personal.webp" width="100%" alt="Beyond the code: crime psychology, deep focus music, digital security and human behavior. Current status: AI-powered security, neural networks, cryptography, Zero Trust and real-time services."></picture><br>
+<img src="assets/profile/connect-title.webp" width="100%" alt="Let’s connect. Open to collaborations on AI and security projects."><br>
+<a href="https://github.com/StratagemVX"><img src="assets/profile/link-github.webp" width="23%" alt="GitHub"></a> <a href="https://chethan-kumar-portfolio.vercel.app/"><img src="assets/profile/link-portfolio.webp" width="23%" alt="Portfolio"></a> <a href="https://linkedin.com/in/chethan-kumar-b-s-781a002bb"><img src="assets/profile/link-linkedin.webp" width="23%" alt="LinkedIn"></a> <a href="mailto:chethan.athulith@outlook.com"><img src="assets/profile/link-email.webp" width="23%" alt="Email Chethan"></a><br>
+<img src="assets/profile/skyline.webp" width="100%" alt="">
+</div>
 
-**Designing systems that think, defend, and scale.** My current focus is building AI-powered security systems. In [SpellSense](https://github.com/StratagemVX/spellSense-NLP_AAT), I compare how two NLP engines correct the same sentence. In [SecretSnap](https://github.com/StratagemVX/Secret-snap), I explore how to encrypt a secret before sharing it.
+<details>
+<summary>Profile details, technologies and contribution history</summary>
 
-![System initialize: Chethan Kumar B S, Architect of Intelligent & Secure Systems. Security First. Intelligence Always.](assets/profile/initialize.svg)
+I’m **Chethan Kumar B S**. I build full-stack applications, language tools and computer vision prototypes. My current focus is AI-powered security systems. **Security First. Intelligence Always.**
 
-![What I do: cybersecurity, AI engineering, full-stack development, and database engineering.](assets/profile/domains.svg)
+| Area | Focus |
+| --- | --- |
+| Cybersecurity | Penetration testing, vulnerability assessment, security architecture and Zero Trust |
+| AI engineering | Neural network design, ML deployment, computer vision and natural language processing |
+| Full-stack development | Scalable APIs, microservices, real-time systems and cloud architecture |
+| Database engineering | Query optimization, schema design, data security and performance tuning |
 
-![Mission map: AI and deep learning, cybersecurity, Next.js, mobile development, and UI/UX design lead toward production-ready systems.](assets/profile/mission.svg)
+**Languages and tools** · Python, JavaScript, TypeScript, C++, React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST APIs, GraphQL, MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV, Docker, Git, Linux and VS Code.
 
-![Tech arsenal: Python, JavaScript, TypeScript, C++, React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST APIs, GraphQL, MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV, Docker, Git, Linux, and VS Code.](assets/profile/arsenal.svg)
+**Mission** · Develop skills in AI, security, Next.js, mobile development and UI/UX design, and apply them in production-ready systems.
 
-### GitHub analytics
+**Beyond the code** · Crime psychology, deep focus music, digital security and human behavior.
 
-24 public repositories · 1 star across 23 non-fork repositories. The most common primary languages across my public non-fork repositories are TypeScript (8), JavaScript (3), HTML (3). Snapshot taken December 6, 2026.
+> Technology is responsibility. Intelligence is power. Security is protection.
 
-[![Contribution snake for StratagemVX](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)](https://github.com/StratagemVX?tab=overview)
+**Analytics** · Snapshot dated December 6, 2026. Language counts use GitHub’s primary language per public non-fork repository. Four repositories had no detected language. The third card groups five less common languages together.
 
 [Contribution history](https://github.com/StratagemVX?tab=overview) · [Public repositories](https://github.com/StratagemVX?tab=repositories)
+
+![Contribution snake](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)
+
+Technology icons from [Devicon](https://github.com/devicons/devicon).
+
+</details>
 
 <details>
 <summary>Explore all eleven featured repositories</summary>
@@ -36,20 +58,3 @@
 | [`microfinance`](https://github.com/StratagemVX/microfinance) | **Micro Finance System** | Node.js / MongoDB / EJS Loan Origination Portal |
 
 </details>
-
-![Beyond the code: crime psychology, deep focus music, digital security, and human behavior.](assets/profile/interests.svg)
-
-### Current status
-
-I’m learning about neural networks and working on AI-powered security systems. My backend and database interests include real-time services, cryptography, and Zero Trust architecture.
-
-> Technology is responsibility. Intelligence is power. Security is protection.<br>
-> — Stratagem VX
-
-### Let’s connect
-
-Open to collaborations on AI and security projects.
-
-[GitHub](https://github.com/StratagemVX) · [Portfolio](https://chethan-kumar-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/chethan-kumar-b-s-781a002bb) · [Email](mailto:chethan.athulith@outlook.com)
-
-<img src="assets/profile/skyline.webp" width="100%" alt="">
