@@ -16,14 +16,41 @@ I build language tools, indoor perception prototypes, and privacy-focused web ap
 
 ## Featured projects
 
-> **Verification note:** Walkthrough links and preview images below are pinned to verified audit commits so they resolve immediately and remain stable even if PR branches are deleted after merge.
+### [spellSense-NLP_AAT](https://github.com/StratagemVX/spellSense-NLP_AAT)
+Compare SymSpell and TextBlob spelling corrections side by side with per-token candidates, edit distances, and confidence scores.
 
-| Project | What a user can accomplish | Links & Preview |
-|---|---|---|
-| [**spellSense-NLP_AAT**](https://github.com/StratagemVX/spellSense-NLP_AAT) | Compare SymSpell and TextBlob spelling corrections side by side with per-token candidates, edit distances, and confidence scores. | [Repository](https://github.com/StratagemVX/spellSense-NLP_AAT) · [Walkthrough (PR #5)](https://github.com/StratagemVX/spellSense-NLP_AAT/blob/597b588b5ae068feb169a13673b5c3ec48752815/README.md#23-evaluator-walkthrough--5-minute-demo-script)<br><img src="https://raw.githubusercontent.com/StratagemVX/spellSense-NLP_AAT/597b588b5ae068feb169a13673b5c3ec48752815/docs/screenshots/corrector-desktop.png" width="280" alt="SpellSense Corrector result"> |
-| [**Queue-buddy-final**](https://github.com/StratagemVX/Queue-buddy-final) | Track clinic OPD queues with estimated wait times and advance patient tokens from the Doctor Panel in built-in **Demo Mode**. | [Repository](https://github.com/StratagemVX/Queue-buddy-final) · [Walkthrough (PR #3)](https://github.com/StratagemVX/Queue-buddy-final/blob/36e3f5818982067d54f8463ee8b9e719a30874c8/README.md#23-evaluator-walkthrough--5-minute-demo-script)<br><img src="https://raw.githubusercontent.com/StratagemVX/Queue-buddy-final/36e3f5818982067d54f8463ee8b9e719a30874c8/docs/screenshots/queue-status-desktop.png" width="280" alt="QueueBuddy live queue status in Demo Mode"> |
-| [**Major-Project**](https://github.com/StratagemVX/Major-Project) | Run a YOLOv8n + OpenCV prototype (early-stage) to track object centroids, lateral speed, and bounding-box approach velocity on webcam or sample images. | [Repository](https://github.com/StratagemVX/Major-Project) · [Walkthrough (PR #3)](https://github.com/StratagemVX/Major-Project/blob/194541587247018215cc0a5d81b0296140eaae16/README.md#23-evaluator-walkthrough--5-minute-demo-script)<br><img src="https://raw.githubusercontent.com/StratagemVX/Major-Project/194541587247018215cc0a5d81b0296140eaae16/docs/screenshots/inference-output.png" width="280" alt="Major-Project YOLOv8n CPU inference output"> |
-| [**KarnexTracker**](https://github.com/StratagemVX/KarnexTracker) | Manage tasks, habits, assignments, weekly schedules, and printable PDF reports in a client-side React 19 + Zustand workspace. | [Repository](https://github.com/StratagemVX/KarnexTracker) · [Walkthrough (PR #3)](https://github.com/StratagemVX/KarnexTracker/blob/a5bda3fb8e7c2aa7a318ad083b787c88c5c54218/README.md#23-evaluator-walkthrough--5-minute-demo-script) |
+[Repository](https://github.com/StratagemVX/spellSense-NLP_AAT) · [Try the walkthrough](https://github.com/StratagemVX/spellSense-NLP_AAT/blob/main/README.md#23-evaluator-walkthrough--5-minute-demo-script)
+
+<img src="https://raw.githubusercontent.com/StratagemVX/spellSense-NLP_AAT/main/docs/screenshots/corrector-desktop.png" width="520" alt="SpellSense AI Spelling Corrector showing misspelled input tokens highlighted in red and consensus corrections in green">
+
+*Interactive `/corrector` workspace highlighting detected misspellings (`Thiss`, `sentnce`, `sevral`, `speling`, `misstakes`, `algoritm`, `comparision`) alongside the consensus corrected sentence.*
+
+### [Queue-buddy-final](https://github.com/StratagemVX/Queue-buddy-final)
+Track clinic OPD queues with estimated wait times and advance patient tokens from the Doctor Panel in built-in **Demo Mode**.
+
+[Repository](https://github.com/StratagemVX/Queue-buddy-final) · [Try the walkthrough](https://github.com/StratagemVX/Queue-buddy-final/blob/36e3f5818982067d54f8463ee8b9e719a30874c8/README.md#23-evaluator-walkthrough--5-minute-demo-script)
+
+<img src="https://raw.githubusercontent.com/StratagemVX/Queue-buddy-final/36e3f5818982067d54f8463ee8b9e719a30874c8/docs/screenshots/queue-status-desktop.png" width="520" alt="QueueBuddy Live Queue Status board in Demo Mode showing 6 in-progress tokens and 11 waiting tokens with estimated wait times">
+
+*Live Queue Status board running in built-in **Demo Mode** (`Currently Being Served` and `Waiting` columns with per-doctor wait estimates).*
+
+### [Major-Project](https://github.com/StratagemVX/Major-Project)
+Early-stage YOLOv8n + OpenCV prototype implementing multi-frame webcam centroid and approach-velocity tracking (`input_layer/webcam.py`), with CPU still-image **object detection** demonstrated below.
+
+[Repository](https://github.com/StratagemVX/Major-Project) · [Try the walkthrough](https://github.com/StratagemVX/Major-Project/blob/194541587247018215cc0a5d81b0296140eaae16/README.md#23-evaluator-walkthrough--5-minute-demo-script)
+
+<img src="https://raw.githubusercontent.com/StratagemVX/Major-Project/194541587247018215cc0a5d81b0296140eaae16/docs/screenshots/inference-output.png" width="420" alt="YOLOv8n CPU object detection output on a street scene identifying one bus and three pedestrians with bounding boxes and confidence labels">
+
+*CPU still-image object detection output (`input_layer/yolov8n.pt`) showing bounding boxes and confidence labels for 1 `bus` (`0.87`) and 3 `person` detections (`0.87`, `0.85`, `0.83`); multi-frame velocity (`V:0.0`) requires sequential video/webcam frames.*
+
+### [KarnexTracker](https://github.com/StratagemVX/KarnexTracker)
+Manage assignments, habits, tasks, weekly schedules, and printable PDF reports in a client-side React 19 + Zustand workspace.
+
+[Repository](https://github.com/StratagemVX/KarnexTracker) · [Try the walkthrough](https://github.com/StratagemVX/KarnexTracker/blob/a5bda3fb8e7c2aa7a318ad083b787c88c5c54218/README.md#23-evaluator-walkthrough--5-minute-demo-script)
+
+<img src="https://raw.githubusercontent.com/StratagemVX/KarnexTracker/a5bda3fb8e7c2aa7a318ad083b787c88c5c54218/docs/screenshots/overview-desktop.png" width="520" alt="KarnexTracker Smart Assignment Tracker spreadsheet workspace showing status cards, assignment table, and Habit Tracker and Dashboard Report tabs">
+
+*Smart Assignment Tracker workspace (`Momentum Workspace`) with local autosave, status/priority summaries, and `Assignment Tracker`, `Habit Tracker`, and `Dashboard Report` tabs.*
 
 <p align="center">
   <a href="https://github.com/StratagemVX?tab=repositories"><strong>Browse repositories →</strong></a>
