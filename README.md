@@ -1,28 +1,22 @@
-![Stratagem VX — Chethan Kumar B S. A tree and waterfalls on a floating island beneath a glowing portal.](assets/profile/hero.webp)
+![Stratagem VX — Chethan Kumar B S. AI Engineer · Ethical Hacker · System Architect.](assets/profile/hero.webp)
 
-![System initialize. Profile ready. Hi, I’m Chethan Kumar B S. I build full-stack applications, language tools, and computer vision prototypes.](assets/profile/initialize.svg)
+**Designing systems that think, defend, and scale.** My current focus is building AI-powered security systems. In [SpellSense](https://github.com/StratagemVX/spellSense-NLP_AAT), I compare how two NLP engines correct the same sentence. In [SecretSnap](https://github.com/StratagemVX/Secret-snap), I explore how to encrypt a secret before sharing it.
 
-I’m **Chethan Kumar B S**, a Computer Science & Engineering student at MVJ College of Engineering, Bengaluru. In [SpellSense](https://github.com/StratagemVX/spellSense-NLP_AAT), I compare how two spelling engines correct the same sentence. With [PRISM](https://github.com/StratagemVX/Major-Project), I explore how computer vision can help people navigate indoor spaces.
+![System initialize: Chethan Kumar B S, Architect of Intelligent & Secure Systems. Security First. Intelligence Always.](assets/profile/initialize.svg)
 
-<table>
-<tr><td width="41%"><img src="assets/profile/domains.svg" alt="What I do: AI and machine learning, web security, full-stack systems, and developer tools."></td><td width="59%"><img src="assets/profile/mission.webp" alt="Current mission map: learn, build real-world projects, contribute to open source, research, and share knowledge and tools."></td></tr>
-</table>
+![What I do: cybersecurity, AI engineering, full-stack development, and database engineering.](assets/profile/domains.svg)
 
-![Tech arsenal: Python, Java, TypeScript, OpenCV, YOLOv8, SymSpell, React, Vite, FastAPI, Express, Web Crypto, AES-GCM, Docker and GitHub Actions.](assets/profile/arsenal.svg)
+![Mission map: AI and deep learning, cybersecurity, Next.js, mobile development, and UI/UX design lead toward production-ready systems.](assets/profile/mission.svg)
+
+![Tech arsenal: Python, JavaScript, TypeScript, C++, React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST APIs, GraphQL, MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV, Docker, Git, Linux, and VS Code.](assets/profile/arsenal.svg)
 
 ### GitHub analytics
 
-[![Animated contribution grid for StratagemVX](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)](https://github.com/StratagemVX?tab=overview)
+24 public repositories · 1 star across 23 non-fork repositories. The most common primary languages across my public non-fork repositories are TypeScript (8), JavaScript (3), HTML (3). Snapshot taken December 6, 2026.
 
-[Contribution history](https://github.com/StratagemVX?tab=overview) · [Public repositories](https://github.com/StratagemVX?tab=repositories) · [Graph generation workflow](.github/workflows/snake.yml)
+[![Contribution snake for StratagemVX](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)](https://github.com/StratagemVX?tab=overview)
 
-### Selected work
-
-| Project | What you can explore |
-| --- | --- |
-| [SecretSnap](https://github.com/StratagemVX/Secret-snap) | How a browser can encrypt a secret before sharing it. |
-| [MediQueue](https://github.com/StratagemVX/Queue-buddy-final) | How a hospital outpatient queue updates in real time. |
-| [Karnex Tracker](https://github.com/StratagemVX/KarnexTracker) | A workspace for tracking student assignments and habits. |
+[Contribution history](https://github.com/StratagemVX?tab=overview) · [Public repositories](https://github.com/StratagemVX?tab=repositories)
 
 <details>
 <summary>Explore all eleven featured repositories</summary>
@@ -43,7 +37,18 @@ I’m **Chethan Kumar B S**, a Computer Science & Engineering student at MVJ Col
 
 </details>
 
+![Beyond the code: crime psychology, deep focus music, digital security, and human behavior.](assets/profile/interests.svg)
+
+### Current status
+
+I’m learning about neural networks and working on AI-powered security systems. My backend and database interests include real-time services, cryptography, and Zero Trust architecture.
+
+> Technology is responsibility. Intelligence is power. Security is protection.<br>
+> — Stratagem VX
+
 ### Let’s connect
+
+Open to collaborations on AI and security projects.
 
 [GitHub](https://github.com/StratagemVX) · [Portfolio](https://chethan-kumar-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/chethan-kumar-b-s-781a002bb) · [Email](mailto:chethan.athulith@outlook.com)
 
