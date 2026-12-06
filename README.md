@@ -1,4 +1,4 @@
-<img src="assets/profile/hero.webp" width="100%" alt="Stratagem VX · Chethan Kumar B S · AI Engineer, Ethical Hacker, System Architect">
+<img src="assets/profile/hero-retouched.webp" width="100%" alt="Stratagem VX · Chethan Kumar B S · AI Engineer, Ethical Hacker, System Architect">
 
 ## System initialize
 
@@ -16,7 +16,7 @@ I build language tools, indoor perception prototypes, and privacy-focused web ap
 
 ## Current mission map
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/StratagemVX/StratagemVX/aa9f0451972fca4b62be854dc7f7103e9ded621d/assets/profile/work-mission-mobile.webp"><img src="https://raw.githubusercontent.com/StratagemVX/StratagemVX/aa9f0451972fca4b62be854dc7f7103e9ded621d/assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, Cloud Architecture &amp; DevOps, and UI/UX."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/profile/mission-stacked.svg"><img src="assets/profile/mission-panels.svg" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, Cloud Architecture &amp; DevOps, and UI/UX."></picture>
 
 I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architecture & DevOps**, and **UI/UX design**.
 
