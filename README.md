@@ -24,6 +24,13 @@ I’m exploring **deep learning**, **Zero Trust**, **Next.js**, **Cloud Architec
 
 ## Building AI products
 
+**Inside SpellSense** · When you submit a sentence in compare mode, TextBlob and SymSpell each suggest corrections. SpellSense compares their suggestions word by word and returns the recommended text with an explanation for each change.
+
+[![SpellSense comparison flow. An input sentence passes through TextBlob and SymSpell, then their candidates are compared to produce recommended text.](assets/profile/spellsense-flow.svg)](assets/profile/spellsense-flow.svg)
+
+<details>
+<summary>Explore my AI product learning roadmap</summary>
+
 My learning roadmap connects two tracks. The research track focuses on model quality. The MLOps track focuses on the data and infrastructure a model needs in production. **Impact Millions** is my long-term goal.
 
 ```mermaid
@@ -41,6 +48,8 @@ graph TD
     style A fill:#F85D7F,stroke:#fff,stroke-width:2px,color:#fff
     style G fill:#F8D866,stroke:#fff,stroke-width:2px,color:#000
 ```
+
+</details>
 
 ## Tech arsenal
 
@@ -77,21 +86,21 @@ The squares show my public contribution levels from **December 7, 2025 through D
 <br clear="all">
 
 <details>
-<summary>Explore all eleven featured repositories</summary>
+<summary>Explore all eleven featured projects</summary>
 
-| Repository | Project Identity | Domain |
-|---|---|---|
-| [`myportfolio`](https://github.com/StratagemVX/myportfolio) | **Chethan Kumar Portfolio** | React + Vite Prerendered Portfolio & Serverless API |
-| [`spellSense-NLP_AAT`](https://github.com/StratagemVX/spellSense-NLP_AAT) | **SpellSense** | FastAPI SymSpell & TextBlob NLP Workbench |
-| [`SDC-Level-3`](https://github.com/StratagemVX/SDC-Level-3) | **Shadow Message Cipher** | Encrypted Express/Socket.IO & React Messaging App |
-| [`Secret-snap`](https://github.com/StratagemVX/Secret-snap) | **SecretSnap** | Client-Side Ephemeral Secret Sharing UI |
-| [`Major-Project`](https://github.com/StratagemVX/Major-Project) | **PRISM Perception Engine** | YOLOv8 + OpenCV Perception Prototype |
-| [`arogyamitraa`](https://github.com/StratagemVX/arogyamitraa) | **Arogya Mitra** | Multilingual Healthcare Triage PWA |
-| [`Queue-buddy-final`](https://github.com/StratagemVX/Queue-buddy-final) | **MediQueue** | Real-Time Hospital OPD Queue Management |
-| [`Lab-Clarity-Final`](https://github.com/StratagemVX/Lab-Clarity-Final) | **Lab Clarity** | Clinical Biomarker Reference & PDF Platform |
-| [`KarnexTracker`](https://github.com/StratagemVX/KarnexTracker) | **Karnex Tracker** | Student Assignment & Habit Workspace |
-| [`Cloud-AAT`](https://github.com/StratagemVX/Cloud-AAT) | **ChatApp** | Spring Boot WebSocket Messaging & FAQ Chatbot |
-| [`microfinance`](https://github.com/StratagemVX/microfinance) | **Micro Finance System** | Node.js / MongoDB / EJS Loan Origination Portal |
+| Project | Focus |
+| --- | --- |
+| [Chethan Kumar Portfolio](https://github.com/StratagemVX/myportfolio) | React + Vite Prerendered Portfolio & Serverless API |
+| [SpellSense](https://github.com/StratagemVX/spellSense-NLP_AAT) | FastAPI SymSpell & TextBlob NLP Workbench |
+| [Shadow Message Cipher](https://github.com/StratagemVX/SDC-Level-3) | Encrypted Express/Socket.IO & React Messaging App |
+| [SecretSnap](https://github.com/StratagemVX/Secret-snap) | Client-Side Ephemeral Secret Sharing UI |
+| [PRISM Perception Engine](https://github.com/StratagemVX/Major-Project) | YOLOv8 + OpenCV Perception Prototype |
+| [Arogya Mitra](https://github.com/StratagemVX/arogyamitraa) | Multilingual Healthcare Triage PWA |
+| [MediQueue](https://github.com/StratagemVX/Queue-buddy-final) | Real-Time Hospital OPD Queue Management |
+| [Lab Clarity](https://github.com/StratagemVX/Lab-Clarity-Final) | Clinical Biomarker Reference & PDF Platform |
+| [Karnex Tracker](https://github.com/StratagemVX/KarnexTracker) | Student Assignment & Habit Workspace |
+| [ChatApp](https://github.com/StratagemVX/Cloud-AAT) | Spring Boot WebSocket Messaging & FAQ Chatbot |
+| [Micro Finance System](https://github.com/StratagemVX/microfinance) | Node.js / MongoDB / EJS Loan Origination Portal |
 
 </details>
 
