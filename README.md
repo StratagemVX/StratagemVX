@@ -1,37 +1,31 @@
-# StratagemVX — Engineer Profile & Portfolio Hub
+![Stratagem VX — Chethan Kumar B S. A tree and waterfalls on a floating island beneath a glowing portal.](assets/profile/hero.webp)
 
-> GitHub profile configuration repository for Chethan Kumar B S (`StratagemVX`), showcasing full-stack web systems, applied AI/ML projects, security hardening work, and daily contribution snake generation (`.github/workflows/snake.yml`).
+![System initialize. Profile ready. Hi, I’m Chethan Kumar B S. I build full-stack applications, language tools, and computer vision prototypes.](assets/profile/initialize.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chethan%20Kumar-0A0A2E?style=for-the-badge&logo=linkedin&logoColor=a855f7)](https://linkedin.com/in/chethan-kumar-b-s-781a002bb)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0A0A2E?style=for-the-badge&logo=vercel&logoColor=a855f7)](https://chethan-kumar-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-StratagemVX-0A0A2E?style=for-the-badge&logo=github&logoColor=a855f7)](https://github.com/StratagemVX)
+I’m **Chethan Kumar B S**, a Computer Science & Engineering student at MVJ College of Engineering, Bengaluru. In [SpellSense](https://github.com/StratagemVX/spellSense-NLP_AAT), I compare how two spelling engines correct the same sentence. With [PRISM](https://github.com/StratagemVX/Major-Project), I explore how computer vision can help people navigate indoor spaces.
 
----
+<table>
+<tr><td width="41%"><img src="assets/profile/domains.svg" alt="What I do: AI and machine learning, web security, full-stack systems, and developer tools."></td><td width="59%"><img src="assets/profile/mission.webp" alt="Current mission map: learn, build real-world projects, contribute to open source, research, and share knowledge and tools."></td></tr>
+</table>
 
-## Executive Profile
+![Tech arsenal: Python, Java, TypeScript, OpenCV, YOLOv8, SymSpell, React, Vite, FastAPI, Express, Web Crypto, AES-GCM, Docker and GitHub Actions.](assets/profile/arsenal.svg)
 
-I am a Computer Science & Engineering student at **MVJ College of Engineering, Bengaluru**, building full-stack web applications, applied NLP and computer vision systems, and security-hardened web services.
+### GitHub analytics
 
----
+[![Animated contribution grid for StratagemVX](https://raw.githubusercontent.com/StratagemVX/StratagemVX/output/github-contribution-grid-snake-dark.svg)](https://github.com/StratagemVX?tab=overview)
 
-## Core Engineering Domains
+[Contribution history](https://github.com/StratagemVX?tab=overview) · [Public repositories](https://github.com/StratagemVX?tab=repositories) · [Graph generation workflow](.github/workflows/snake.yml)
 
-### Cybersecurity & Applied Web Hardening
-- Client-side secret sharing prototypes (`Secret-snap` Web Crypto AES-256-GCM / PBKDF2 in PR #2) and encrypted messaging (`SDC-Level-3` CryptoJS + Bearer HMAC API/Socket auth in PR #2).
-- Authentication hardening, fail-closed secret configuration, CORS allowlisting, and automated CI checks.
+### Selected work
 
-### Artificial Intelligence, NLP & Machine Learning
-- Assistive indoor perception prototype using YOLOv8 and OpenCV (`Major-Project`).
-- Dual-engine NLP spelling comparison service built with FastAPI, SymSpell, TextBlob, and React (`spellSense-NLP_AAT`).
-- Supervised tabular regression study (`LinearRegression`, `RandomForestRegressor`) on Ames Housing data (`sdc-activity`).
+| Project | What you can explore |
+| --- | --- |
+| [SecretSnap](https://github.com/StratagemVX/Secret-snap) | How a browser can encrypt a secret before sharing it. |
+| [MediQueue](https://github.com/StratagemVX/Queue-buddy-final) | How a hospital outpatient queue updates in real time. |
+| [Karnex Tracker](https://github.com/StratagemVX/KarnexTracker) | A workspace for tracking student assignments and habits. |
 
-### Full-Stack Engineering
-- React 18/19, TypeScript, Vite, and Tailwind CSS frontends.
-- Node.js/Express, FastAPI (Python), and Spring Boot 3 (Java 21) REST/WebSocket backends with Docker and GitHub Actions CI.
-
----
-
-## Selected Public Repositories
+<details>
+<summary>Explore all eleven featured repositories</summary>
 
 | Repository | Project Identity | Domain |
 |---|---|---|
@@ -47,18 +41,10 @@ I am a Computer Science & Engineering student at **MVJ College of Engineering, B
 | [`Cloud-AAT`](https://github.com/StratagemVX/Cloud-AAT) | **ChatApp** | Spring Boot WebSocket Messaging & FAQ Chatbot |
 | [`microfinance`](https://github.com/StratagemVX/microfinance) | **Micro Finance System** | Node.js / MongoDB / EJS Loan Origination Portal |
 
----
+</details>
 
-## Profile Automation & Maintenance
+### Let’s connect
 
-- **Contribution Graph Automation:** `.github/workflows/snake.yml` generates `dist/github-contribution-grid-snake-dark.svg` on a daily schedule (`cron: "0 0 * * *"`) via `Platane/snk@v3` and publishes it to the `output` branch.
-- **Note:** Keep repository links aligned with active canonical repositories (avoid linking archived duplicates) and never place credentials or private data in profile markdown.
+[GitHub](https://github.com/StratagemVX) · [Portfolio](https://chethan-kumar-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/chethan-kumar-b-s-781a002bb) · [Email](mailto:chethan.athulith@outlook.com)
 
----
-
-## Contact & Professional Links
-
-- **GitHub:** [https://github.com/StratagemVX](https://github.com/StratagemVX)
-- **Portfolio Website:** [https://chethan-kumar-portfolio.vercel.app/](https://chethan-kumar-portfolio.vercel.app/)
-- **LinkedIn:** [https://linkedin.com/in/chethan-kumar-b-s-781a002bb](https://linkedin.com/in/chethan-kumar-b-s-781a002bb)
-- **Email:** [chethan.athulith@outlook.com](mailto:chethan.athulith@outlook.com)
+<img src="assets/profile/skyline.webp" width="100%" alt="">
