@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/profile/hero.webp" width="100%" alt="Stratagem VX · Chethan Kumar B S · AI Engineer, Ethical Hacker, System Architect"><br>
 <img src="assets/profile/boot.webp" width="100%" alt="System initialize. I build full-stack applications, language tools and computer vision prototypes. My focus is AI-powered security."><br>
-<picture><source media="(max-width: 600px)" srcset="assets/profile/work-mission-mobile.webp"><img src="assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, mobile development and UI/UX."></picture><br>
+<picture><source media="(max-width: 600px)" srcset="assets/profile/work-mission-mobile.webp"><img src="assets/profile/work-mission.webp" width="100%" alt="What I do: AI, cybersecurity, full-stack development and System Design Architect. Mission map: deep learning, Zero Trust, Next.js, Cloud Architecture &amp; DevOps, and UI/UX."></picture><br>
 <img src="assets/profile/technology.webp" width="100%" alt="Tech arsenal: Python, JavaScript, TypeScript, TensorFlow, PyTorch, OpenCV, React, Next.js, Tailwind, Node.js, Express, MySQL, MongoDB, Redis, Docker, Git and Linux."><br>
 <img src="assets/profile/metrics.webp" width="100%" alt="December 6, 2026 public snapshot: 24 repositories, 23 non-forks and 1 star on non-forks. Among 19 non-forks with a detected primary language: TypeScript 8, JavaScript 3, HTML 3, other 5."><br>
 <picture><source media="(max-width: 600px)" srcset="assets/profile/personal-mobile.webp"><img src="assets/profile/personal.webp" width="100%" alt="Beyond the code: crime psychology, deep focus music, digital security and human behavior. Current status: AI-powered security, neural networks, cryptography, Zero Trust and real-time services."></picture><br>
@@ -24,7 +24,7 @@ I’m **Chethan Kumar B S**. I build full-stack applications, language tools and
 
 **Languages and tools** · Python, JavaScript, TypeScript, C++, React, Next.js, Tailwind CSS, HTML5, Node.js, Express, REST APIs, GraphQL, MySQL, MongoDB, Redis, PostgreSQL, TensorFlow, PyTorch, scikit-learn, OpenCV, Docker, Git, Linux and VS Code.
 
-**Mission** · Develop skills in AI, security, Next.js, mobile development and UI/UX design, and apply them in production-ready systems.
+**Mission** · Develop skills in AI, security, Next.js, Cloud Architecture & DevOps, and UI/UX design, and apply them in production-ready systems.
 
 **Beyond the code** · Crime psychology, deep focus music, digital security and human behavior.
 
